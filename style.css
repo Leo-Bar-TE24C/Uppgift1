@@ -1,0 +1,72 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: 20vh 60vh 20vh;
+    align-items: stretch;
+    text-align: center;
+}
+
+div{
+    border: solid black 3px;
+    border-radius: 5px;
+    margin: 8px;
+}
+
+#dino{
+    grid-column: 1/2;
+    align-self: stretch;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+
+img{
+    max-width: 70%;
+}
+
+nav{
+    border: solid black 3px;
+    border-radius: 5px;
+    margin: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+title{
+    grid-column: 2/3;
+}
+
+main{
+    border: solid black 3px;
+    border-radius: 5px;
+    margin: 8px;
+}
+
+article{
+    border: solid black 3px;
+    border-radius: 5px;
+    margin: 8px;
+}
+
+footer{
+    grid-column: 2/3;
+    border: solid black 3px;
+    border-radius: 5px;
+    margin: 8px;
+}
+
+ul{
+    text-align: left;
+    align-self: center;
+}
+
+p{
+    text-align: left;
+}
+
+#contact{
+    text-align: center;
+    font-weight: bold;
+}
